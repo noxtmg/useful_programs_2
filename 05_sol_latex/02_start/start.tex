@@ -1,0 +1,140 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{polski}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{xcolor}
+\lstdefinestyle{pythonstyle}{
+    language=Python,
+    backgroundcolor=\color{gray!15},   % Szare tło
+    basicstyle=\ttfamily\small,        % Czcionka jednopozycyjna
+    keywordstyle=\color{blue}\bfseries,% Słowa kluczowe na niebiesko
+    stringstyle=\color{red!80!black},  % Tekst/napisy na czerwono
+    commentstyle=\color{green!50!black}, % Komentarze na zielono
+    showstringspaces=false,            % Brak znaczników spacji w napisach
+    breaklines=true,                   % Zawijanie długich linii
+    frame=single,                      % Pojedyncza ramka wokół kodu
+    rulecolor=\color{gray!40},          % Kolor ramki
+    inputencoding=utf8,
+    extendedchars=true,
+    literate=
+        {ą}{{\k{a}}}1
+        {ć}{{\'c}}1
+        {ę}{{\k{e}}}1
+        {ł}{{\l{}}}1
+        {ń}{{\'n}}1
+        {ó}{{\'o}}1
+        {ś}{{\'s}}1
+        {ź}{{\'z}}1
+        {ż}{{\.z}}1
+        {Ą}{{\k{A}}}1
+        {Ć}{{\'C}}1
+        {Ę}{{\k{E}}}1
+        {Ł}{{\L{}}}1
+        {Ń}{{\'N}}1
+        {Ó}{{\'O}}1
+        {Ś}{{\'S}}1
+        {Ź}{{\'Z}}1
+        {Ż}{{\.Z}}1
+}
+\usepackage{graphicx}
+\usepackage{microtype}
+
+\title{Leonhard Euler – Geniusz Matematyki}
+\author{Jakub Prokop}
+\date{Listopad 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Biografia i osiągnięcia}
+
+\textbf{Leonhard Euler} był szwajcarskim matematykiem i fizykiem, który wniósł ogromny wkład w rozwój wielu dziedzin nauki, takich jak rachunek różniczkowy i całkowy, teoria grafów oraz analiza matematyczna. Uważany jest za \textit{jednego z najwybitniejszych matematyków} w historii. Często błędnie przypisuje się mu stworzenie liczb zespolonych, ale w rzeczywistości jedynie uporządkował i sformalizował ich teorię.
+
+Wzór Eulera dla wielościanów wyraża się jako $V - E + F = 2$, gdzie $V$ to liczba wierzchołków, $E$ krawędzi, a $F$ ścian. Słynna tożsamość $e^{i\pi} + 1 = 0$ łączy w jednym równaniu pięć najważniejszych stałych matematycznych. Ponadto wzór $e^{ix} = \cos(x) + i\sin(x)$ wiąże funkcje wykładnicze z trygonometrycznymi.
+
+\section{Wzory}
+
+Tożsamość Eulera jest powszechnie uznawana za najpiękniejszy wzór w całej matematyce, ponieważ w niezwykle prostej i eleganckiej relacji łączy ze sobą pięć najważniejszych stałych matematycznych: $0$, $1$, liczbę $e$ (podstawę logarytmu naturalnego), liczbę urojoną $i$ oraz liczbę $\pi$.
+
+Euler odkrył ten związek w 1748 roku w swoim przełomowym dziele \textit{Introductio in analysin infinitorum}. Dokonał tego poprzez analizę rozwinięć funkcji w szeregi potęgowe (szeregi Maclaurina) – wstawił wartości urojone do szeregu opisującego funkcję eksponencjalną, co pozwoliło mu połączyć ją bezpośrednio z funkcjami trygonometrycznymi (sinusem i kosinusem) i ostatecznie zapisać fundamentalne równanie:
+
+$$
+e^{i\pi} + 1 = 0
+$$
+
+Twierdzenie Eulera o wielościanach. Euler sformułował tę relację w 1750 roku w liście do Christiana Goldbacha, a szczegółowo opublikował w 1752 roku. Do jej odkrycia doprowadziła go analiza strukturalna brył – zauważył stałą wartość niezmiennika (charakterystyki eulerowskiej) niezależnie od stopnia skomplikowania wypukłego wielościanu:
+
+$$
+V - E + F = 2
+$$
+
+Rozwiązanie problemu bazylejskiego. Euler rozwiązał ten problem poprzez potraktowanie funkcji $\sin(x)$ jako \textit{wielomianu o nieskończonym stopniu} i porównanie rozwinięcia w szereg Taylora z jej iloczynową reprezentacją przez miejsca zerowe:
+
+$$
+\sum_{i=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}
+$$
+
+\section{Wybrane zagadnienia i notacja}
+
+Euler wprowadził m.in. oznaczenie funkcji $f(x)$, stałą $e$ oraz symbol jednostki urojonej $i$.
+
+\subsection{Ważne pojęcia}
+
+\begin{itemize}
+    \item Teoria grafów (problem mostów królewieckich)
+    \item Liczby pierwsze i hipoteza Riemanna
+    \item Mechanika płynów i ciała sztywnego
+\end{itemize}
+
+\subsection{Chronologia życia}
+
+\begin{enumerate}
+    \item 1707 – Narodziny w Bazylei
+    \item 1727 – Przeprowadzka do Petersburga
+    \item 1783 – Śmierć w Petersburgu
+\end{enumerate}
+
+\subsection{Zadania do wykonania}
+
+\begin{itemize}
+    \item[$\boxtimes$]  Przeczytać biografię Eulera  
+    \item[$\square$] Przeanalizować dowód na wzór Eulera
+    \item[$\square$] Uruchomić skrypt w Colabie
+\end{itemize}
+
+\subsection{Podsumowanie wkładu naukowego}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Dziedzina} & \textbf{Główny wkład} & \textbf{Notacja / Odkrycie} \\ \hline
+Analiza & Rachunek różniczkowy & $e$, $f(x)$ \\ \hline
+Geometria & Tożsamość Eulera & $e^{i\pi} + 1 = 0$ \\ \hline
+Teoria grafów & Problem mostów królewieckich & Grafy eulerowskie \\ \hline
+\end{tabular}
+\end{table}
+
+\begin{lstlisting}[style=pythonstyle]
+import numpy as np
+
+# Przybliżenie wartości e za pomocą ciągu (1 + 1/n)^n
+n = 1000000
+e_approx = (1 + 1/n)**n
+print(f"Przybliżona wartość e: {e_approx}")
+\end{lstlisting}
+
+Więcej interaktywnych obliczeń znajdziesz na stronie \href{http://colab.research.google.com}{Google Colab}
+
+\begin{figure}[h]
+    \centering 
+    \includegraphics[width=0.8\textwidth]{euler.png}
+    \caption{Leonhard Euler}
+    \label{euler}
+\end{figure}
+\end{document}
