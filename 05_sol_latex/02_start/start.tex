@@ -4,9 +4,13 @@
 \usepackage{polski}
 \usepackage{enumitem}
 \usepackage{amssymb}
-\usepackage{hyperref}
 \usepackage{listings}
 \usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage[normalem]{ulem} % Pakiet do przekreśleń (\sout{...})
+\usepackage{hyperref}       % hyperref najlepiej ładować na końcu preambuły
+
 \lstdefinestyle{pythonstyle}{
     language=Python,
     backgroundcolor=\color{gray!15},   % Szare tło
@@ -40,8 +44,6 @@
         {Ź}{{\'Z}}1
         {Ż}{{\.Z}}1
 }
-\usepackage{graphicx}
-\usepackage{microtype}
 
 \title{Leonhard Euler – Geniusz Matematyki}
 \author{Jakub Prokop}
@@ -53,7 +55,7 @@
 
 \section{Biografia i osiągnięcia}
 
-\textbf{Leonhard Euler} był szwajcarskim matematykiem i fizykiem, który wniósł ogromny wkład w rozwój wielu dziedzin nauki, takich jak rachunek różniczkowy i całkowy, teoria grafów oraz analiza matematyczna. Uważany jest za \textit{jednego z najwybitniejszych matematyków} w historii. Często błędnie przypisuje się mu stworzenie liczb zespolonych, ale w rzeczywistości jedynie uporządkował i sformalizował ich teorię.
+\textbf{Leonhard Euler} był szwajcarskim matematykiem i fizykiem, który wniósł ogromny wkład w rozwój wielu dziedzin nauki, takich jak rachunek różniczkowy i całkowy, teoria grafów oraz analiza matematyczna. Uważany jest za \textit{jednego z najwybitniejszych matematyków} w historii. Często błędnie przypisuje się mu \sout{stworzenie liczb zespolonych} (w rzeczywistości jedynie uporządkował i sformalizował ich teorię).
 
 Wzór Eulera dla wielościanów wyraża się jako $V - E + F = 2$, gdzie $V$ to liczba wierzchołków, $E$ krawędzi, a $F$ ścian. Słynna tożsamość $e^{i\pi} + 1 = 0$ łączy w jednym równaniu pięć najważniejszych stałych matematycznych. Ponadto wzór $e^{ix} = \cos(x) + i\sin(x)$ wiąże funkcje wykładnicze z trygonometrycznymi.
 
@@ -76,7 +78,7 @@ $$
 Rozwiązanie problemu bazylejskiego. Euler rozwiązał ten problem poprzez potraktowanie funkcji $\sin(x)$ jako \textit{wielomianu o nieskończonym stopniu} i porównanie rozwinięcia w szereg Taylora z jej iloczynową reprezentacją przez miejsca zerowe:
 
 $$
-\sum_{i=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}
+\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}
 $$
 
 \section{Wybrane zagadnienia i notacja}
@@ -102,7 +104,7 @@ Euler wprowadził m.in. oznaczenie funkcji $f(x)$, stałą $e$ oraz symbol jedno
 \subsection{Zadania do wykonania}
 
 \begin{itemize}
-    \item[$\boxtimes$]  Przeczytać biografię Eulera  
+    \item[$\boxtimes$] Przeczytać biografię Eulera  
     \item[$\square$] Przeanalizować dowód na wzór Eulera
     \item[$\square$] Uruchomić skrypt w Colabie
 \end{itemize}
@@ -129,12 +131,13 @@ e_approx = (1 + 1/n)**n
 print(f"Przybliżona wartość e: {e_approx}")
 \end{lstlisting}
 
-Więcej interaktywnych obliczeń znajdziesz na stronie \href{http://colab.research.google.com}{Google Colab}
+Więcej interaktywnych obliczeń znajdziesz na stronie \href{http://colab.research.google.com}{Google Colab}.
 
 \begin{figure}[h]
     \centering 
-    \includegraphics[width=0.8\textwidth]{euler.png}
-    \caption{Leonhard Euler}
-    \label{euler}
+    \includegraphics[width=0.8\textwidth]{wykres.png}
+    \caption{Wykres}
+    \label{fig:wykres}
 \end{figure}
+
 \end{document}
