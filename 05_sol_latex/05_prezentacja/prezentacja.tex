@@ -1,0 +1,199 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% Kodowanie i język polski dla pdfLaTeX
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{lmodern}
+
+% Pakiety matematyczne i graficzne
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+% Wygląd i kolorystyka prezentacji
+\usetheme{Berkeley}
+\usecolortheme{owl}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{caption}[numbered]
+
+% Dane tytułowe
+\title[Ogólna Teoria Względności]{Ogólna Teoria Względności (OTW)}
+\subtitle{Grawitacja jako zakrzywienie czasoprzestrzeni}
+\author[Jakub Prokop]{Jakub Prokop}
+\date{\today}
+
+\begin{document}
+
+% ==================== SLAJD 1: TYTUŁOWY ====================
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% ==================== SLAJD 2: SPIS TREŚCI ====================
+\begin{frame}
+    \frametitle{Plan prezentacji}
+    \tableofcontents
+\end{frame}
+
+% ==================== SLAJD 3: WPROWADZENIE ====================
+\section{Fundamenty teorii}
+\begin{frame}
+    \frametitle{Od grawitacji Newtona do teorii Einsteina}
+    \begin{itemize}
+        \item W fizyce klasycznej grawitacja jest siłą działającą natychmiastowo na odległość:
+        \[
+            \vec{F} = -G \frac{M m}{r^2} \hat{r}
+        \]
+        \item Szczególna teoria względności (1905) ogranicza prędkość rozchodzenia się oddziaływań do prędkości światła $c$.
+        \item Albert Einstein (1915) zastąpił pojęcie siły grawitacji geometrią czterowymiarowej czasoprzestrzeni.
+    \end{itemize}
+
+    \begin{block}{Główna idea OTW (John Archibald Wheeler)}
+        „Czasoprzestrzeń mówi materii, jak ma się poruszać, a materia mówi czasoprzestrzeni, jak ma się zakrzywiać.”
+    \end{block}
+\end{frame}
+
+% ==================== SLAJD 4: ZASADA RÓWNOWAŻNOŚCI ====================
+\begin{frame}
+    \frametitle{Zasada równoważności}
+    \begin{columns}[T]
+        \begin{column}{0.52\textwidth}
+            \textbf{Kroki rozumowania Einsteina:}
+            \begin{enumerate}
+                \item Masa bezwładna ($m_b$) jest równa masie grawitacyjnej ($m_g$).
+                \item Swobodny spadek w polu grawitacyjnym jest lokalnie nieodróżnialny od stanu nieważkości.
+                \item Przyspieszenie rakiety w pustej przestrzeni daje te same efekty co jednorodne pole grawitacyjne.
+            \end{enumerate}
+        \end{column}
+        \begin{column}{0.44\textwidth}
+            \begin{exampleblock}{Wniosek obserwacyjny}
+                Promień światła przechodzący poprzecznie przez przyspieszającą windę ulega zakrzywieniu — zatem grawitacja musi uginać światło!
+            \end{exampleblock}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ==================== SLAJD 5: GEOMETRIA CZASOPRZESTRZENI ====================
+\section{Matematyczny opis czasoprzestrzeni}
+\begin{frame}
+    \frametitle{Metryka i tensor metryczny}
+    Odległość nieskończenie bliskich zdarzeń w zakrzywionej czasoprzestrzeni opisuje interwał czasoprzestrzenny:
+    \begin{equation}
+        ds^2 = \sum_{\mu=0}^{3} \sum_{\nu=0}^{3} g_{\mu\nu} \, dx^\mu \, dx^\nu = g_{\mu\nu} \, dx^\mu \, dx^\nu
+    \end{equation}
+
+    \begin{itemize}
+        \item $g_{\mu\nu}$ — symetryczny \textbf{tensor metryczny} ($4 \times 4$), kodujący geometrię przestrzeni.
+        \item Dla płaskiej czasoprzestrzeni Minkowskiego: $\eta_{\mu\nu} = \mathrm{diag}(-1, 1, 1, 1)$.
+        \item Cząstki swobodne poruszają się po \textbf{liniach geodezyjnych}:
+        \[
+            \frac{d^2 x^\lambda}{d\tau^2} + \Gamma^\lambda_{\mu\nu} \frac{dx^\mu}{d\tau} \frac{dx^\nu}{d\tau} = 0
+        \]
+    \end{itemize}
+\end{frame}
+
+% ==================== SLAJD 6: RÓWNANIA POLA EINSTEINA ====================
+\begin{frame}
+    \frametitle{Równania pola Einsteina}
+    Związek między krzywizną czasoprzestrzeni a rozkładem materii i energii wyrażają równania Einsteina:
+    \begin{equation}
+        R_{\mu\nu} - \frac{1}{2} R g_{\mu\nu} + \Lambda g_{\mu\nu} = \frac{8\pi G}{c^4} T_{\mu\nu}
+    \end{equation}
+
+    \begin{columns}[T]
+        \begin{column}{0.48\textwidth}
+            \begin{block}{Strona geometryczna (lewa)}
+                \begin{itemize}
+                    \item $R_{\mu\nu}$ — tensor krzywizny Ricciego
+                    \item $R$ — skalar krzywizny
+                    \item $\Lambda$ — stała kosmologiczna
+                \end{itemize}
+            \end{block}
+        \end{column}
+        \begin{column}{0.48\textwidth}
+            \begin{alertblock}{Strona fizyczna (prawa)}
+                \begin{itemize}
+                    \item $T_{\mu\nu}$ — tensor energii-pędu
+                    \item Stała sprzężenia $\frac{8\pi G}{c^4} \approx 2{,}07 \times 10^{-43}\,\mathrm{N}^{-1}$ świadczy o ogromnej „sztywności” czasoprzestrzeni.
+                \end{itemize}
+            \end{alertblock}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ==================== SLAJD 7: WIZUALIZACJA (GRAFIKA) ====================
+\section{Przewidywania i obserwacje}
+\begin{frame}
+    \frametitle{Grawitacja jako geometria czasoprzestrzeni}
+    \begin{columns}[c]
+        \begin{column}{0.55\textwidth}
+            \begin{figure}
+                \centering
+                \includegraphics[width=0.95\textwidth]{spacetime.png}
+                \caption{Wizualizacja zakrzywienia siatki czasoprzestrzeni przez masę Ziemi.}
+            \end{figure}
+        \end{column}
+        \begin{column}{0.42\textwidth}
+            \begin{itemize}
+                \item Masa Ziemi ($M_\oplus$) odkształca lokalną geometrię czasoprzestrzeni.
+                \item Obiekty na orbicie poruszają się po liniach geodezyjnych w tej krzywiźnie, a nie pod wpływem „siły przyciągania”.
+                \item Głębiej w studni potencjału czas płynie wolniej (grawitacyjna dylatacja czasu):
+                \[
+                    \Delta t_0 = \Delta t \sqrt{1 - \frac{2GM_\oplus}{r c^2}}
+                \]
+            \end{itemize}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ==================== SLAJD 8: CZARNE DZIURY ====================
+\begin{frame}
+    \frametitle{Metryka Schwarzschilda i czarne dziury}
+    Dla sferycznie symetrycznej, nierotującej masy $M$ w próżni otrzymujemy rozwiązanie Schwarzschilda:
+    \[
+        ds^2 = -\left(1 - \frac{r_s}{r}\right) c^2 dt^2 + \left(1 - \frac{r_s}{r}\right)^{-1} dr^2 + r^2 \left(d\theta^2 + \sin^2\theta \, d\phi^2\right)
+    \]
+
+    \begin{exampleblock}{Promień Schwarzschilda (horyzont zdarzeń)}
+        \[
+            r_s = \frac{2GM}{c^2}
+        \]
+        Dla Ziemi wynosi on zaledwie $r_s \approx 8{,}87\,\mathrm{mm}$, a dla Słońca $r_s \approx 2{,}95\,\mathrm{km}$.
+    \end{exampleblock}
+
+    \begin{alertblock}{Osobliwość centralna}
+        W punkcie $r = 0$ krzywizna czasoprzestrzeni dąży do nieskończoności, co wyznacza granicę stosowalności klasycznej OTW.
+    \end{alertblock}
+\end{frame}
+
+% ==================== SLAJD 9: FALE GRAWITACYJNE I GPS ====================
+\begin{frame}
+    \frametitle{Współczesne potwierdzenia i zastosowania}
+    \begin{enumerate}
+        \item \textbf{Precesja peryhelium Merkurego} — zgodność obserwacji z teorią co do $43''$ na stulecie.
+        \item \textbf{Fale grawitacyjne} — zmarszczki czasoprzestrzeni rozchodzące się z prędkością $c$, zarejestrowane bezpośrednio przez detektor LIGO w 2015 roku.
+        \item \textbf{Dylatacja czasu w systemie GPS} — zegary na satelitach spieszą się o ok. $45\,\mu\mathrm{s}$ dziennie z powodu słabszego pola grawitacyjnego (efekt OTW) oraz spowalniają o $7\,\mu\mathrm{s}$ z powodu ruchu (STW).
+    \end{enumerate}
+
+    \begin{block}{Znaczenie praktyczne}
+        Bez poprawek relatywistycznych błąd lokalizacji GPS narastałby o ok. $11\,\mathrm{km}$ każdego dnia!
+    \end{block}
+\end{frame}
+
+% ==================== SLAJD 10: PODSUMOWANIE ====================
+\section{Podsumowanie}
+\begin{frame}
+    \frametitle{Podsumowanie}
+    \begin{itemize}
+        \item Ogólna teoria względności zastąpiła pojęcie siły grawitacji geometrią zakrzywionej czasoprzestrzeni.
+        \item Równania Einsteina łączą geometrię ($G_{\mu\nu}$) z rozkładem materii i energii ($T_{\mu\nu}$).
+        \item Teoria przeszła wszystkie dotychczasowe testy doświadczalne — od soczewkowania grawitacyjnego po detekcję fal grawitacyjnych i obrazowanie czarnych dziur (EHT).
+    \end{itemize}
+
+    \vspace{0.6cm}
+    \centering
+    \Large\textbf{Dziękuję za uwagę!}
+\end{frame}
+
+\end{document}
