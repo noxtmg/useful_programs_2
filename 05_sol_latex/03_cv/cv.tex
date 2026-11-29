@@ -1,0 +1,116 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{bubblecv}
+
+% --- NADPISANIE KOLORÓW NA PALETĘ SHIRE ---
+\definecolor{cvcolor}{HTML}{2D4A3E}             % Głęboka leśna zieleń (ikony, nagłówki, paski)
+\definecolor{cvtimelinecolor}{HTML}{5C4833}     % Ciepły brąz dębu (linia osi czasu)
+\definecolor{cvavatarbordercolor}{HTML}{C59B27} % Złoto pierścienia (ramka awatara)
+\definecolor{cvlightcolor}{HTML}{EAE6DC}        % Pergamin (tło pasków językowych)
+
+\begin{document}
+
+% Jeśli masz w folderze resources/ plik avatar.jpg lub avatar.png, wpisz [avatar] zamiast []
+\begin{cv}[bilbo.png]{Bilbo Baggins}{Kasztelan Shire}
+
+\cvsection[summary]{Profil} %-----------------------------------------------------------
+
+Doświadczony gospodarz, dawny włamywacz wyprawy do Samotnej Góry oraz szanowany hobbit z Bag End. Posiadam wieloletnie doświadczenie w zarządzaniu zasobami, prowadzeniu ksiąg majętności, organizacji przyjęć oraz utrzymywaniu porządku i dostatku. Ubiegam się o urząd Kasztelana Shire, aby zapewnić bezpieczeństwo, ciągłość dostaw spichlerzowych oraz ład we wszystkich ćwiartkach.
+
+\cvsection[work]{Doświadczenie} %------------------------------------------------------
+
+\begin{cvevent}[1290][obecnie]
+    \cvname{Zarządca Majątku Bag End}
+    \cvdescription{Bag End, Hobbiton, Shire}
+    \begin{itemize}
+        \item Samodzielne prowadzenie pełnej dokumentacji i inwentarza spiżarni oraz piwnic.
+        \item Negocjowanie dostaw z lokalnymi dostawcami z Nad Wody i Oatbarton.
+        \item Utrzymywanie dobrych relacji z krasnoludami, elfami oraz czarodziejami.
+    \end{itemize}
+\end{cvevent}
+
+\cvseparator[2]
+\begin{cvevent}[2941 T.E.]
+    \cvname{Ekspert ds. Infiltracji i Odzyskiwania Mienia}
+    \cvdescription{Kompania Thorina Dębowej Tarczy, Erebor}
+    \begin{itemize}
+        \item Audyt i bezpieczny podział majątku ze smoczego leża.
+        \item Negocjacje dyplomatyczne podczas Bitwy Pięciu Armii.
+        \item Pomyślna wymiana Arkenstonu w celu zapobieżenia konfliktowi zbrojnemu.
+    \end{itemize}
+\end{cvevent}
+
+\cvsection[target]{Osiągnięcia} %----------------------------------------------------------
+
+\begin{cvevent}[2942 T.E.][obecnie]
+    \cvname{Autor pamiętników i kronikarz}
+    Spisanie dziejów \textit{,,Tam i z powrotem''}, znajomość geografii Śródziemia oraz lokalnego prawa hipotecznego Shire (przydatne przy roszczeniach Sackville-Bagginsów).
+\end{cvevent}
+
+\cvsidebar %-----------------------------------------------------------------------------
+
+\cvsection[contact]{Kontakt} %----------------------------------------------------------
+
+\begin{cvitem}[Envelope][4]
+    \textbf{Email}\\
+    \href{mailto:bilbo@bagend.shire}{\texttt{bilbo@bagend.shire}}
+\end{cvitem}
+
+\cvseparator[3]
+\begin{cvitem}[Phone][4]
+    \textbf{Telefon}\\
+    Kruk: \texttt{Gwaihir-Express}
+\end{cvitem}
+
+\cvseparator[3]
+\begin{cvitem}[Home][4]
+    \textbf{Adres}\\
+    Bag End, Hobbiton\\Shire
+\end{cvitem}
+
+\cvseparator[3]
+\begin{cvitem}[Globe][4]
+    \textbf{Strona}\\
+    \href{https://shire.gov/bagend}{\texttt{shire.gov/bagend}}
+\end{cvitem}
+
+\cvsection[skills]{Umiejętności} %-----------------------------------------------------------
+
+\begin{cvitem}
+    Zarządzanie spiżarnią i inwentarzem
+\end{cvitem}
+
+\cvseparator
+\begin{cvitem}
+    Dyplomacja i negocjacje
+\end{cvitem}
+
+\cvseparator
+\begin{cvitem}
+    Pisanie kronik i kaligrafia
+\end{cvitem}
+
+\cvseparator
+\begin{cvitem}
+    Skrytość i ostrożność
+\end{cvitem}
+
+\cvseparator
+\begin{cvitem}
+    Organizacja uczt i festynów
+\end{cvitem}
+
+\cvsection[languages]{Języki} %--------------------------------------------------------
+
+\cvskill{Wspólny (Westron)}{Ojczysty}{1.0}
+\cvskill{Sindarin}{Zaawansowany}{0.75}
+\cvskill{Khuzdul}{Podstawowy}{0.35}
+
+\end{cv}
+
+\cvfootnote{
+    \tiny Wyrażam zgodę na przetwarzanie moich danych osobowych przez Radę Hobbitów dla potrzeb niezbędnych do realizacji procesu rekrutacji na stanowisko Kasztelana Shire.
+}
+
+\end{document}
