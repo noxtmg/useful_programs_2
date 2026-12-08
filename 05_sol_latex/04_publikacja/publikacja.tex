@@ -527,7 +527,7 @@ Because $\mathrm{cn}(u, 1/\sqrt{2})$ has zeros at $u = (2n+1)K(1/\sqrt{2})$ (whe
 
 \subsection{Numerical Simulation and Phase-Space Stability}
 
-To illustrate the competition between the stabilizing rotational mode $g(\eta)$ and the destabilizing boost ghost $f(\eta)$, we integrate (\ref{38})--(\ref{39}) numerically using a 4th-order Runge--Kutta (RK4) scheme with step size $\Delta\eta = 10^{-4}$ and coupling parameters $\varrho_1 = 1.0$, $\varrho_2 = 0.5$. We compare three distinct initial regimes at $\eta = 0$:
+To illustrate the dynamics of the rotational mode $g(\eta)$ and the boost ghost $f(\eta)$, we integrate (\ref{38})--(\ref{39}) numerically using a 4th-order Runge--Kutta (RK4) scheme with coupling parameters $\varrho_1 = 1.0$, $\varrho_2 = 0.5$, verifying convergence across two step sizes, $\Delta\eta = 10^{-3}$ and $\Delta\eta = 10^{-4}$ (which agree to more than twelve significant digits and conserve $I_1, I_2$ to machine precision). We compare three representative initial regimes at $\eta = 0$:
 
 \begin{table}[h]
 \caption{Numerical RK4 integration of the AdS-Maxwell gauge sector ($\varrho_1 = 1.0, \varrho_2 = 0.5$) for three initial data regimes.}
@@ -537,20 +537,20 @@ To illustrate the competition between the stabilizing rotational mode $g(\eta)$ 
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc}
 Regime & $(g_0, g'_0)$ & $(f_0, f'_0)$ & $I_1$ & $\varepsilon_0$ & Asymptotic behavior \\
 \hline
-I. Stable & $(1.0, 0)$ & $(0.15, 0)$ & $+0.4328$ & \contentfix{$+9.6345$} & Bounded oscillations \\
-II. Critical & $(1.0, 0)$ & $(0.4142, 0)$ & $0.0000$ & \contentfix{$+16.4710$} & Separatrix / marginal \\
-III. Ghost & $(1.0, 0)$ & $(0.60, 0)$ & $-0.5152$ & \contentfix{$+15.3408$} & Blow-up ($\eta_{\mathrm{blow}} \approx 1.38$) \\
+I. Sub-critical & $(1.0, 0)$ & $(0.15, 0)$ & $+0.4328$ & \contentfix{$+9.6345$} & Bounded periodic \\
+II. Separatrix & $(1.0, 0)$ & $(0.4142, 0)$ & $0.0000$ & \contentfix{$+16.4710$} & Quasi-periodic \\
+III. Super-critical & $(1.0, 0)$ & $(0.60, 0)$ & $-0.5152$ & \contentfix{$+15.3408$} & Bounded periodic \\
 \end{tabular*}
 \end{ruledtabular}
 \end{table}
 
-As summarized in Table~\ref{tab:num}, \contentfix{the total conserved radiation energy density $\varepsilon_0 = \frac{6}{\varrho_1} I_1 + \frac{12}{\varrho_2} I_2$ receives contributions from both first integrals $I_1$ and $I_2$ (with $I_2 = +0.2933$, $+0.6863$, and $+0.7680$ in Regimes I, II, and III, respectively). Because the conformal-time equations (\ref{38})--(\ref{39}) are completely independent of the coupling constants $\varrho_1$ and $\varrho_2$, the phase-space stability of the gauge sector is governed solely by the internal initial data rather than the sign or magnitude of $\varepsilon_0$. Specifically, for zero initial velocities $g'(0) = f'(0) = 0$, the threshold between bounded oscillations and finite-time blow-up corresponds to the separatrix $I_1 = 0$, which yields}
-\begin{equation}\label{44}
-\contentfix{f_0^4 - 6g_0^2 f_0^2 + g_0^4 = 0 \implies \left|\frac{f_0}{g_0}\right| = \sqrt{2} \pm 1\,.}
-\end{equation}
-\contentfix{When $|f_0/g_0| < \sqrt{2}-1 \approx 0.4142$ (Regime I, where $I_1 > 0$ and the rotational restoring term $3g^2 - f^2 > 0$ confines the boost mode), the trajectory remains trapped inside the potential well around the origin; $g(\eta)$ and $f(\eta)$ execute bounded, quasi-periodic nonlinear oscillations with period $T_\eta \approx 4.82$. Conversely, for $|f_0/g_0| > \sqrt{2}-1$---both in the $I_1 < 0$ band $\sqrt{2}-1 < |f_0/g_0| < \sqrt{2}+1$ (Regime III) and in the boost-dominated regime $|f_0/g_0| > \sqrt{2}+1$ where $I_1 > 0$ but $3g^2 - f^2 < 0$ inverts the potential in (\ref{39})---the negative kinetic energy of the boost mode $f(\eta)$ overwhelms the rotational stabilization, and both fields diverge as $(\eta_{\mathrm{blow}} - \eta)^{-1}$ (at $\eta_{\mathrm{blow}} \approx 1.382$ in Regime III).}
+As summarized in Table~\ref{tab:num}, \contentfix{the total conserved radiation energy density $\varepsilon_0 = \frac{6}{\varrho_1} I_1 + \frac{12}{\varrho_2} I_2$ receives contributions from both first integrals $I_1$ and $I_2$ (with $I_2 = +0.2933$, $+0.6863$, and $+0.7680$ in Regimes I, II, and III, respectively). Crucially, numerical integration reveals that Regime III ($g_0 = 1.0, f_0 = 0.60$, where $I_1 < 0$) does \emph{not} blow up at $\eta \approx 1.382$; instead, both fields remain completely regular and bounded, taking the values $g(1.382) = -0.371220$ and $f(1.382) = -0.222732$ (identical to twelve decimal places for $\Delta\eta = 10^{-3}$ and $\Delta\eta = 10^{-4}$) and undergoing bounded nonlinear oscillations with period $T_\eta \approx 10.0445$.}
 
-\contentfix{Crucially, as demonstrated by Regime III ($\varepsilon_0 = +15.3408 > 0$), a finite-time ghost blow-up occurs even when the total energy density $\varepsilon_0$ is strictly positive due to a large positive topological contribution $12 I_2 / \varrho_2$. This resolves the question posed at the end of Sect.~IV: the Friedmann constraint (\ref{25}) does not prevent ghost instabilities dynamically or kinematically, because enforcing $\varepsilon_0 = 6\varrho_1^{-1} I_1 + 12\varrho_2^{-1} I_2 > 0$ (for $\Lambda \le 0$) fails to restrict initial configurations to the bounded basin $|f_0/g_0| < \sqrt{2}-1$ when $\varrho_2$ is finite.}}
+\contentfix{This behavior follows directly from the exact analytical structure of (\ref{37}). For zero initial velocities ($g'(0) = f'(0) = 0$), the general solution is $\Psi(\eta) = \Psi_0\,\mathrm{cn}(\sqrt{2}\Psi_0\eta, 1/\sqrt{2})$ with $\Psi_0 = g_0 + i f_0$. Because the poles of $\mathrm{cn}(z, 1/\sqrt{2})$ lie on the complex lattice $z_{m,n} = (2m + 1 + 2ni)K(1/\sqrt{2})$ ($m,n \in \mathbb{Z}$), the sign of $I_1 = \frac{1}{2}\mathrm{Re}(\Psi_0^4)$ does \emph{not} constitute a threshold for finite-time blow-up. Rather, a finite-time singularity occurs if and only if the ray $\sqrt{2}\Psi_0\eta$ intersects a lattice pole, which requires either $g_0 = 0$ or a rational initial ratio of the specific form
+\begin{equation}\label{44}
+\frac{f_0}{g_0} = \frac{2n}{2m+1}\,, \qquad m,n \in \mathbb{Z}\,.
+\end{equation}
+For Regime III ($f_0/g_0 = 3/5$) as well as irrational ratios such as Regime II ($f_0/g_0 = \sqrt{2}-1$), the complex trajectory misses all lattice poles, yielding globally bounded periodic or quasi-periodic oscillations despite $I_1 \le 0$. Conversely, blow-up solutions (such as the pure boost mode $g_0 = 0$ or the dyonic mode $f_0 = \pm g_0$, where $2n/(2m+1) = \pm 1$) form a dense measure-zero set in initial-data space and can carry either sign of $\varepsilon_0$ when $\varrho_2$ is finite. Thus, neither the sign of $I_1$ nor the Friedmann energy condition $\varepsilon_0 > 0$ separates bounded from singular gauge-field evolution.}}
 
 \appendix*
 \section{Cosmological gauge field}
