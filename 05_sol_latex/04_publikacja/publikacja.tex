@@ -533,28 +533,24 @@ To illustrate the competition between the stabilizing rotational mode $g(\eta)$ 
 \caption{Numerical RK4 integration of the AdS-Maxwell gauge sector ($\varrho_1 = 1.0, \varrho_2 = 0.5$) for three initial data regimes.}
 \label{tab:num}
 \scriptsize
-\setlength{\tabcolsep}{2.5pt}
 \begin{ruledtabular}
-\begin{tabular}{lccccc}
-Regime & $(g_0, g'_0)$ & $(f_0, f'_0)$ & $I_1$ & $\varepsilon_0 = \varepsilon a^4$ & Asymptotic Behavior \\
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc}
+Regime & $(g_0, g'_0)$ & $(f_0, f'_0)$ & $I_1$ & $\varepsilon_0$ & Asymptotic behavior \\
 \hline
-I. Stable & $(1.0, 0.0)$ & $(0.15, 0.0)$ & $+0.4328$ & \contentfix{$+2.5965$} & Bounded oscillations \\
-II. Critical & $(1.0, 0.0)$ & $(0.4142, 0.0)$ & $0.0000$ & \contentfix{$0.0000$} & Separatrix / marginal \\
-III. Ghost & $(1.0, 0.0)$ & $(0.60, 0.0)$ & $-0.5152$ & \contentfix{$-3.0912$} & Blow-up ($\eta_{\mathrm{blow}} \approx 1.38$) \\
-\end{tabular}
+I. Stable & $(1.0, 0)$ & $(0.15, 0)$ & $+0.4328$ & \contentfix{$+9.6345$} & Bounded oscillations \\
+II. Critical & $(1.0, 0)$ & $(0.4142, 0)$ & $0.0000$ & \contentfix{$+16.4710$} & Separatrix / marginal \\
+III. Ghost & $(1.0, 0)$ & $(0.60, 0)$ & $-0.5152$ & \contentfix{$+15.3408$} & Blow-up ($\eta_{\mathrm{blow}} \approx 1.38$) \\
+\end{tabular*}
 \end{ruledtabular}
 \end{table}
 
-As summarized in Table~\ref{tab:num}, the threshold between bounded radiation-like oscillations and finite-time ghost blow-up is governed by the sign of the invariant $I_1$. For initial conditions $g(0) = g_0, f(0) = f_0$ with $g'(0) = f'(0) = 0$, the condition $I_1 > 0$ translates to
+As summarized in Table~\ref{tab:num}, \contentfix{the total conserved radiation energy density $\varepsilon_0 = \frac{6}{\varrho_1} I_1 + \frac{12}{\varrho_2} I_2$ receives contributions from both first integrals $I_1$ and $I_2$ (with $I_2 = +0.2933$, $+0.6863$, and $+0.7680$ in Regimes I, II, and III, respectively). Because the conformal-time equations (\ref{38})--(\ref{39}) are completely independent of the coupling constants $\varrho_1$ and $\varrho_2$, the phase-space stability of the gauge sector is governed solely by the internal initial data rather than the sign or magnitude of $\varepsilon_0$. Specifically, for zero initial velocities $g'(0) = f'(0) = 0$, the threshold between bounded oscillations and finite-time blow-up corresponds to the separatrix $I_1 = 0$, which yields}
 \begin{equation}\label{44}
-\begin{split}
-f_0^4 - 6g_0^2 f_0^2 + g_0^4 > 0 &\implies \contentfix{\left|\frac{f_0}{g_0}\right| < \sqrt{2} - 1 \approx 0.4142} \\
-&\quad \contentfix{\text{or} \quad \left|\frac{f_0}{g_0}\right| > \sqrt{2} + 1 \approx 2.4142\,.}
-\end{split}
+\contentfix{f_0^4 - 6g_0^2 f_0^2 + g_0^4 = 0 \implies \left|\frac{f_0}{g_0}\right| = \sqrt{2} \pm 1\,.}
 \end{equation}
-When \contentfix{$|f_0/g_0| < \sqrt{2}-1$ or $|f_0/g_0| > \sqrt{2}+1$} (Regime I), the system remains trapped inside the potential well around the origin; $g(\eta)$ and $f(\eta)$ execute bounded, quasi-periodic nonlinear oscillations with period $T_\eta \approx 4.82$, and the effective radiation energy density $\varepsilon_0$ remains strictly positive. Conversely, once \contentfix{$\sqrt{2}-1 < |f_0/g_0| < \sqrt{2}+1$} (Regime III), the negative kinetic energy of the boost mode $f(\eta)$ overwhelms the rotational restoring force. The trajectory escapes across the hyperbolic separatrix, and both fields diverge as $(\eta_{\mathrm{blow}} - \eta)^{-1}$ at $\eta_{\mathrm{blow}} \approx 1.382$.
+\contentfix{When $|f_0/g_0| < \sqrt{2}-1 \approx 0.4142$ (Regime I, where $I_1 > 0$ and the rotational restoring term $3g^2 - f^2 > 0$ confines the boost mode), the trajectory remains trapped inside the potential well around the origin; $g(\eta)$ and $f(\eta)$ execute bounded, quasi-periodic nonlinear oscillations with period $T_\eta \approx 4.82$. Conversely, for $|f_0/g_0| > \sqrt{2}-1$---both in the $I_1 < 0$ band $\sqrt{2}-1 < |f_0/g_0| < \sqrt{2}+1$ (Regime III) and in the boost-dominated regime $|f_0/g_0| > \sqrt{2}+1$ where $I_1 > 0$ but $3g^2 - f^2 < 0$ inverts the potential in (\ref{39})---the negative kinetic energy of the boost mode $f(\eta)$ overwhelms the rotational stabilization, and both fields diverge as $(\eta_{\mathrm{blow}} - \eta)^{-1}$ (at $\eta_{\mathrm{blow}} \approx 1.382$ in Regime III).}
 
-This resolves the question posed at the end of Sect.~IV: the Friedmann constraint (\ref{25}) does not prevent ghost instabilities dynamically; rather, it acts as an initial-value filter restricting physical cosmological trajectories (for $\Lambda \le 0$) to the sub-critical basin $6\varrho_1^{-1} I_1 + 12\varrho_2^{-1} I_2 > 0$.}
+\contentfix{Crucially, as demonstrated by Regime III ($\varepsilon_0 = +15.3408 > 0$), a finite-time ghost blow-up occurs even when the total energy density $\varepsilon_0$ is strictly positive due to a large positive topological contribution $12 I_2 / \varrho_2$. This resolves the question posed at the end of Sect.~IV: the Friedmann constraint (\ref{25}) does not prevent ghost instabilities dynamically or kinematically, because enforcing $\varepsilon_0 = 6\varrho_1^{-1} I_1 + 12\varrho_2^{-1} I_2 > 0$ (for $\Lambda \le 0$) fails to restrict initial configurations to the bounded basin $|f_0/g_0| < \sqrt{2}-1$ when $\varrho_2$ is finite.}}
 
 \appendix*
 \section{Cosmological gauge field}
