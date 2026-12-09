@@ -520,9 +520,9 @@ where $A$ is the oscillation amplitude and $k = 1/\sqrt{2}$ is the elliptic modu
 \begin{equation}\label{43}
 f(\eta) = B\,\mathrm{nc}\!\left(\sqrt{2}B(\eta - \eta_0),\, k = \frac{1}{\sqrt{2}}\right)\,.
 \end{equation}
-Because $\mathrm{cn}(u, 1/\sqrt{2})$ has zeros at $u = (2n+1)K(1/\sqrt{2})$ (where $K(1/\sqrt{2}) \approx 1.8541$ is the complete elliptic integral of the first kind), the boost field $f(\eta)$ diverges in finite conformal time $\Delta\eta_{\mathrm{blow}} = K(1/\sqrt{2})/(\sqrt{2}B)$.
+Because $\mathrm{cn}(u, 1/\sqrt{2})$ has zeros at $u = (2m+1)K(1/\sqrt{2})$ (where $K(1/\sqrt{2}) \approx 1.85407$ is the complete elliptic integral of the first kind), the boost field $f(\eta)$ diverges in finite conformal time $\Delta\eta_{\mathrm{blow}} = K(1/\sqrt{2})/(\sqrt{2}B)$.
 
-\item \textbf{Equal-amplitude dyonic branch ($f(\eta) = \pm g(\eta)$):} Setting $f = \pm g$ yields $g'' - 4g^3 = 0$, whose solution is $g(\eta) = \pm f(\eta) = A\,\mathrm{nc}\!\left(2A(\eta-\eta_0), 1/\sqrt{2}\right)$, which also undergoes finite-time blow-up.
+\item \textbf{Equal-amplitude dyonic branch ($f(\eta) = \pm g(\eta)$):} Setting $f = \pm g$ yields $g'' - 4g^3 = 0$, whose solution is $g(\eta) = \pm f(\eta) = A\,\mathrm{nc}\!\left(2A(\eta-\eta_0), 1/\sqrt{2}\right)$, which also undergoes finite-time blow-up at $\Delta\eta_{\mathrm{blow}} = K(1/\sqrt{2})/(2A)$.
 \end{enumerate}
 
 \subsection{Numerical Simulation and Phase-Space Stability}
@@ -537,20 +537,24 @@ To illustrate the dynamics of the rotational mode $g(\eta)$ and the boost ghost 
 \begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc}
 Regime & $(g_0, g'_0)$ & $(f_0, f'_0)$ & $I_1$ & $\varepsilon_0$ & Asymptotic behavior \\
 \hline
-I. Sub-critical & $(1.0, 0)$ & $(0.15, 0)$ & $+0.4328$ & \contentfix{$+9.6345$} & Bounded periodic \\
-II. Separatrix & $(1.0, 0)$ & $(0.4142, 0)$ & $0.0000$ & \contentfix{$+16.4710$} & Quasi-periodic \\
-III. Super-critical & $(1.0, 0)$ & $(0.60, 0)$ & $-0.5152$ & \contentfix{$+15.3408$} & Bounded periodic \\
+I. Sub-critical & $(1.0, 0)$ & $(0.15, 0)$ & $+0.4328$ & $+9.6345$ & Bounded periodic \\
+II. Separatrix & $(1.0, 0)$ & $(0.4142, 0)$ & $0.0000$ & $+16.4710$ & Quasi-periodic \\
+III. Super-critical & $(1.0, 0)$ & $(0.60, 0)$ & $-0.5152$ & $+15.3408$ & Blow-up at $\eta \approx 6.5551$ \\
 \end{tabular*}
 \end{ruledtabular}
 \end{table}
 
-As summarized in Table~\ref{tab:num}, \contentfix{the total conserved radiation energy density $\varepsilon_0 = \frac{6}{\varrho_1} I_1 + \frac{12}{\varrho_2} I_2$ receives contributions from both first integrals $I_1$ and $I_2$ (with $I_2 = +0.2933$, $+0.6863$, and $+0.7680$ in Regimes I, II, and III, respectively). Crucially, numerical integration reveals that Regime III ($g_0 = 1.0, f_0 = 0.60$, where $I_1 < 0$) does \emph{not} blow up at $\eta \approx 1.382$; instead, both fields remain completely regular and bounded, taking the values $g(1.382) = -0.371220$ and $f(1.382) = -0.222732$ (identical to twelve decimal places for $\Delta\eta = 10^{-3}$ and $\Delta\eta = 10^{-4}$) and undergoing bounded nonlinear oscillations with period $T_\eta \approx 10.0445$.}
+As summarized in Table~\ref{tab:num}, the total conserved radiation energy density $\varepsilon_0 = \frac{6}{\varrho_1} I_1 + \frac{12}{\varrho_2} I_2$ receives contributions from both first integrals $I_1$ and $I_2$ (with $I_2 = +0.2933$, $+0.6863$, and $+0.7680$ in Regimes I, II, and III, respectively). Crucially, numerical integration reveals that Regime III ($g_0 = 1.0, f_0 = 0.60$, where $I_1 < 0$) does \emph{not} blow up at $\eta = 1.382$; at that instant both fields remain completely regular, taking the values $g(1.382) \approx 0.42089$ and $f(1.382) \approx -0.82728$ (identical to twelve decimal places for $\Delta\eta = 10^{-3}$ and $\Delta\eta = 10^{-4}$). Instead, the true finite-time singularity for Regime III occurs much later, at $\eta_{\mathrm{blow}} = 5K(1/\sqrt{2})/\sqrt{2} \approx 6.5551$.
 
-\contentfix{This behavior follows directly from the exact analytical structure of (\ref{37}). For zero initial velocities ($g'(0) = f'(0) = 0$), the general solution is $\Psi(\eta) = \Psi_0\,\mathrm{cn}(\sqrt{2}\Psi_0\eta, 1/\sqrt{2})$ with $\Psi_0 = g_0 + i f_0$. Because the poles of $\mathrm{cn}(z, 1/\sqrt{2})$ lie on the complex lattice $z_{m,n} = (2m + 1 + 2ni)K(1/\sqrt{2})$ ($m,n \in \mathbb{Z}$), the sign of $I_1 = \frac{1}{2}\mathrm{Re}(\Psi_0^4)$ does \emph{not} constitute a threshold for finite-time blow-up. Rather, a finite-time singularity occurs if and only if the ray $\sqrt{2}\Psi_0\eta$ intersects a lattice pole, which requires either $g_0 = 0$ or a rational initial ratio of the specific form
-\begin{equation}\label{44}
-\frac{f_0}{g_0} = \frac{2n}{2m+1}\,, \qquad m,n \in \mathbb{Z}\,.
+This behavior follows directly from the exact analytical structure of (\ref{37}). For zero initial velocities ($g'(0) = f'(0) = 0$), the general solution is $\Psi(\eta) = \Psi_0\,\mathrm{cn}(\sqrt{2}\Psi_0\eta, 1/\sqrt{2})$ with $\Psi_0 = g_0 + i f_0$. According to the NIST DLMF table of poles for Jacobi elliptic functions (Ref.~\cite{NIST:DLMF}, Table~22.4.T1), $\mathrm{cn}(z, k)$ has simple poles at all complex lattice points
+\begin{equation}\label{44a}
+z_{p,n} = pK(k) + (2n + 1)iK'(k)\,, \qquad p, n \in \mathbb{Z}\,,
 \end{equation}
-For Regime III ($f_0/g_0 = 3/5$) as well as irrational ratios such as Regime II ($f_0/g_0 = \sqrt{2}-1$), the complex trajectory misses all lattice poles, yielding globally bounded periodic or quasi-periodic oscillations despite $I_1 \le 0$. Conversely, blow-up solutions (such as the pure boost mode $g_0 = 0$ or the dyonic mode $f_0 = \pm g_0$, where $2n/(2m+1) = \pm 1$) form a dense measure-zero set in initial-data space and can carry either sign of $\varepsilon_0$ when $\varrho_2$ is finite. Thus, neither the sign of $I_1$ nor the Friedmann energy condition $\varepsilon_0 > 0$ separates bounded from singular gauge-field evolution.}}
+where $K'(k) = K(\sqrt{1 - k^2})$. For the lemniscatic modulus $k = 1/\sqrt{2}$, we have $k' = 1/\sqrt{2}$ and thus $K'(1/\sqrt{2}) = K(1/\sqrt{2}) \approx 1.85407$. Consequently, the sign of $I_1 = \frac{1}{2}\mathrm{Re}(\Psi_0^4)$ does \emph{not} constitute a threshold for finite-time blow-up. Rather, the ray $z(\eta) = \sqrt{2}(g_0 + i f_0)\eta$ ($\eta > 0$) intersects a lattice pole $z_{p,n}$ if and only if $f_0 \neq 0$ and the initial ratio satisfies
+\begin{equation}\label{44}
+\frac{g_0}{f_0} = \frac{p}{2n + 1}\,, \qquad p, n \in \mathbb{Z}\,,
+\end{equation}
+with $\mathrm{sgn}(f_0) = \mathrm{sgn}(2n+1)$ and $\mathrm{sgn}(g_0) = \mathrm{sgn}(p)$ (for $p \neq 0$). For Regime III ($g_0/f_0 = 5/3$, corresponding to $p = 5, n = 1$), the ray hits the pole $z_{5,1} = (5 + 3i)K(1/\sqrt{2})$ at $\eta_{\mathrm{blow}} = 5K(1/\sqrt{2})/\sqrt{2} \approx 6.5551$. By contrast, for rational ratios with an even denominator (such as $g_0/f_0 = 20/3$ in Regime I) or irrational ratios (such as $g_0/f_0 = \sqrt{2}+1$ on the separatrix Regime II), the complex trajectory misses all lattice poles $z_{p,n}$, yielding globally bounded periodic or quasi-periodic oscillations despite $I_1 \le 0$. Conversely, singular solutions—including the pure boost mode $g_0 = 0$ ($p = 0$), the dyonic mode $f_0 = \pm g_0$ ($p = \pm 1, n = 0$), and Regime III—form a dense measure-zero set in initial-data space and can carry either sign of $\varepsilon_0$ when $\varrho_2$ is finite. Thus, neither the sign of $I_1$ nor the Friedmann energy condition $\varepsilon_0 > 0$ separates bounded from singular gauge-field evolution.}
 
 \appendix*
 \section{Cosmological gauge field}
@@ -790,6 +794,11 @@ and by the European Human Capital Programme.
   R.~Jackiw, N.~S.~Manton,
   ``Symmetries And Conservation Laws In Gauge Theories,''
   Annals Phys.\  {\bf 127 } (1980)  257.
+
+{\color{red}\bibitem{NIST:DLMF}
+  F.~W.~J.~Olver et al. (eds.),
+  ``NIST Digital Library of Mathematical Functions,''
+  \url{https://dlmf.nist.gov/22.4\#T1}, Table~22.4.T1 (Jacobi Elliptic Functions: Zeros, Poles, and Residues).}
 
 \end{thebibliography}
 
